@@ -1,0 +1,13 @@
+<?php
+declare(strict_types=1);
+
+/**
+ * Copy this file to config/db.local.php (gitignored) for custom local credentials.
+ */
+return [
+    'host' => '127.0.0.1',
+    'port' => '3306',
+    'name' => 'nelo_db',
+    'user' => 'root',
+    'pass' => '',
+];
